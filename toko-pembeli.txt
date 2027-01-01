@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#059669">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="My Atika">
+  <title>My Atika - Toko Kelontong & Gas</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/png" sizes="192x192" href="https://i.imgur.com/uktGhXP.png">
+  <link rel="apple-touch-icon" sizes="192x192" href="https://i.imgur.com/uktGhXP.png">
+  <style>
+    html, body, iframe {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+      overflow: hidden;
+      background: #ecfdf5;
+    }
+  </style>
+</head>
+<body>
+  <iframe
+    src="https://script.google.com/macros/s/AKfycbyGOSULryGuH9QCz3DyADC-EWKu4zCajEQ1C-_sA6DYhn_7xAE6YXdhe3k90gPPHHfoeg/exec"
+    allow="clipboard-read; clipboard-write"
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+</body>
+</html>
